@@ -1,6 +1,6 @@
 # 🏎️ WINTERS
 
-**`Content Creator / Modder 🔧`**
+**`Hobbyist Game Developer / Modder 🔧`**
 
-I am a content creator and amatuer modder who runs the sim drifting & racing community Kanto Street Project.
+I am a hobbyist game dev and modder who is passionate about simulation games and RPGs. 
 
